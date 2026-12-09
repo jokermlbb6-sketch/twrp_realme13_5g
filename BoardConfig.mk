@@ -62,7 +62,7 @@ TARGET_KERNEL_CONFIG := ossi_defconfig
 TARGET_KERNEL_SOURCE := kernel/oplus/ossi
 
 # Kernel - prebuilt
-TARGET_FORCE_PREBUILT_KERNEL := false
+TARGET_FORCE_PREBUILT_KERNEL := true
 TARGET_NO_KERNEL := true
 ifeq ($(TARGET_FORCE_PREBUILT_KERNEL),true)
 TARGET_PREBUILT_KERNEL := $(DEVICE_PATH)/prebuilt/kernel
