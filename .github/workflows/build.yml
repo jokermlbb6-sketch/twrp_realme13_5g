@@ -41,7 +41,7 @@ jobs:
           cd ~/twrp
           source build/envsetup.sh
           export ALLOW_MISSING_DEPENDENCIES=true
-          lunch twrp_ossi-eng
+          lunch omni_ossi-eng
           mka vendorbootimage
 
       - name: Upload Hasil Build ke GitHub Releases
