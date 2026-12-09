@@ -19,7 +19,7 @@ AB_OTA_PARTITIONS += \
     vbmeta_vendor \
     system \
     vbmeta_system
-BOARD_USES_RECOVERY_AS_BOOT := true
+BOARD_USES_RECOVERY_AS_BOOT := false
 
 # Architecture
 TARGET_ARCH := arm64
